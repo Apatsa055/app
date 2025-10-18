@@ -1,0 +1,275 @@
+{
+  "bbl": {
+    "nameTH": "ธนาคารกรุงเทพ",
+    "shortName": "BBL",
+    "logoUrl": "https://mpics.mgronline.com/pics/Images/564000003253601.JPEG",
+    "website": "",
+    "hotlineTypes": {
+      "general": "1333, 0-2645-5555",
+      "lostCard": "",
+      "lostAccount": "",
+      "fraudReport": "",
+      "promptpayFreeze": ""
+    }
+  },
+  "kbank": {
+    "nameTH": "ธนาคารกสิกรไทย",
+    "shortName": "KBANK",
+    "logoUrl": "https://www.kasikornbank.com/SiteCollectionDocuments/about/img/logo/logo.png",
+    "website": "",
+    "hotlineTypes": {
+      "general": "0-2888-8888",
+      "lostCard": "",
+      "lostAccount": "",
+      "fraudReport": "",
+      "promptpayFreeze": ""
+    }
+  },
+  "ktb": {
+    "nameTH": "ธนาคารกรุงไทย",
+    "shortName": "KTB",
+    "logoUrl": "https://i.pinimg.com/564x/b0/00/4d/b0004d7dd5cdad9d628e681c703b2b8f.jpg",
+    "website": "",
+    "hotlineTypes": {
+      "general": "1551, 0-2665-5443",
+      "lostCard": "",
+      "lostAccount": "",
+      "fraudReport": "",
+      "promptpayFreeze": ""
+    }
+  },
+  "bay": {
+    "nameTH": "ธนาคารกรุงศรีอยุธยา",
+    "shortName": "BAY",
+    "logoUrl": "https://www.sequelonline.com/wp-content/uploads/2018/07/021.jpg",
+    "website": "",
+    "hotlineTypes": {
+      "general": "1572, 0-2296-2001-5",
+      "lostCard": "",
+      "lostAccount": "",
+      "fraudReport": "",
+      "promptpayFreeze": ""
+    }
+  },
+  "ttb": {
+    "nameTH": "ธนาคารทหารไทยธนชาต",
+    "shortName": "TTB",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/TTB_Logo.svg/1200px-TTB_Logo.svg.png",
+    "website": "",
+    "hotlineTypes": {
+      "general": "1428",
+      "lostCard": "",
+      "lostAccount": "",
+      "fraudReport": "",
+      "promptpayFreeze": ""
+    }
+  },
+  "scb": {
+    "nameTH": "ธนาคารไทยพาณิชย์",
+    "shortName": "SCB",
+    "logoUrl": "https://i.pinimg.com/736x/02/31/87/023187a2f2dc47bbdc809b43c7667b3a.jpg",
+    "website": "",
+    "hotlineTypes": {
+      "general": "0-2777-7777",
+      "lostCard": "",
+      "lostAccount": "",
+      "fraudReport": "",
+      "promptpayFreeze": ""
+    }
+  },
+  "gsb": {
+    "nameTH": "ธนาคารออมสิน",
+    "shortName": "GSB",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/th/thumb/4/4a/Logo_GSB_Thailand.svg/1024px-Logo_GSB_Thailand.svg.png",
+    "website": "",
+    "hotlineTypes": {
+      "general": "1115",
+      "lostCard": "",
+      "lostAccount": "",
+      "fraudReport": "",
+      "promptpayFreeze": ""
+    }
+  },
+  "ghb": {
+    "nameTH": "ธนาคารอาคารสงเคราะห์",
+    "shortName": "GHB",
+    "logoUrl": "https://www.ghbank.co.th/uploads/news/img/cover/2206_1147_th.png",
+    "website": "",
+    "hotlineTypes": {
+      "general": "0-2645-9000",
+      "lostCard": "",
+      "lostAccount": "",
+      "fraudReport": "",
+      "promptpayFreeze": ""
+    }
+  },
+  "cimbt": {
+    "nameTH": "ธนาคารซีไอเอ็มบีไทย",
+    "shortName": "CIMBT",
+    "logoUrl": "https://i.pinimg.com/736x/d8/6f/52/d86f52397a49ce446fd52978a80f0172.jpg",
+    "website": "",
+    "hotlineTypes": {
+      "general": "0-2626-7777",
+      "lostCard": "",
+      "lostAccount": "",
+      "fraudReport": "",
+      "promptpayFreeze": ""
+    }
+  },
+  "kkp": {
+    "nameTH": "ธนาคารเกียรตินาคินภัทร",
+    "shortName": "KKP",
+    "logoUrl": "https://s3-symbol-logo.tradingview.com/kiatnakin-phatra-bank--600.png",
+    "website": "",
+    "hotlineTypes": {
+      "general": "0-2681-5555",
+      "lostCard": "",
+      "lostAccount": "",
+      "fraudReport": "",
+      "promptpayFreeze": ""
+    }
+  },
+  "tcrb": {
+    "nameTH": "ธนาคารไทยเครดิตเพื่อรายย่อย",
+    "shortName": "TCRB",
+    "logoUrl": "https://s3-symbol-logo.tradingview.com/thai-credit-bank-public-company-lim-non-voting--600.png",
+    "website": "",
+    "hotlineTypes": {
+      "general": "0-2697-5454",
+      "lostCard": "",
+      "lostAccount": "",
+      "fraudReport": "",
+      "promptpayFreeze": ""
+    }
+  },
+  "lhbank": {
+    "nameTH": "ธนาคารแลนด์ แอนด์ เฮาส์",
+    "shortName": "LHBANK",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/LHB_Logo_short.svg/1200px-LHB_Logo_short.svg.png",
+    "website": "",
+    "hotlineTypes": {
+      "general": "0-2459-0000",
+      "lostCard": "",
+      "lostAccount": "",
+      "fraudReport": "",
+      "promptpayFreeze": ""
+    }
+  },
+  "tisco": {
+    "nameTH": "ธนาคารทิสโก้",
+    "shortName": "TISCO",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/th/6/6a/%E0%B8%98%E0%B8%99%E0%B8%B2%E0%B8%84%E0%B8%B2%E0%B8%A3%E0%B8%97%E0%B8%B4%E0%B8%AA%E0%B9%82%E0%B8%81%E0%B9%89.png",
+    "website": "",
+    "hotlineTypes": {
+      "general": "0-2633-6000",
+      "lostCard": "",
+      "lostAccount": "",
+      "fraudReport": "",
+      "promptpayFreeze": ""
+    }
+  },
+  "uob": {
+    "nameTH": "ธนาคารยูโอบี",
+    "shortName": "UOB",
+    "logoUrl": "https://cms-tpq.theparq.com/wp-content/uploads/2020/07/UOB_LOGO_800x800.png",
+    "website": "",
+    "hotlineTypes": {
+      "general": "0-2285-1555",
+      "lostCard": "",
+      "lostAccount": "",
+      "fraudReport": "",
+      "promptpayFreeze": ""
+    }
+  },
+  "scbt": {
+    "nameTH": "ธนาคารสแตนดาร์ดชาร์เตอร์ด (ไทย)",
+    "shortName": "SCBT",
+    "logoUrl": "https://www.dpa.or.th/storage/uploads/bank/dpa_bank_scthai@2x.png",
+    "website": "",
+    "hotlineTypes": {
+      "general": "1595",
+      "lostCard": "",
+      "lostAccount": "",
+      "fraudReport": "",
+      "promptpayFreeze": ""
+    }
+  },
+  "ibank": {
+    "nameTH": "ธนาคารอิสลามแห่งประเทศไทย",
+    "shortName": "IBANK",
+    "logoUrl": "https://www.mariaproperty.com/assets/uploads/6.jpg",
+    "website": "",
+    "hotlineTypes": {
+      "general": "1302",
+      "lostCard": "",
+      "lostAccount": "",
+      "fraudReport": "",
+      "promptpayFreeze": ""
+    }
+  },
+  "baac": {
+    "nameTH": "ธนาคารเพื่อการเกษตรและสหกรณ์การเกษตร",
+    "shortName": "BAAC",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/BAAC_Logo.svg/2048px-BAAC_Logo.svg.png",
+    "website": "",
+    "hotlineTypes": {
+      "general": "0-2555-0555",
+      "lostCard": "",
+      "lostAccount": "",
+      "fraudReport": "",
+      "promptpayFreeze": ""
+    }
+  },
+  "exim": {
+    "nameTH": "ธนาคารเพื่อการส่งออกและนำเข้าแห่งประเทศไทย",
+    "shortName": "EXIM",
+    "logoUrl": "https://moneyexpo.net/wp-content/uploads/2023/06/EXIM-2.jpg",
+    "website": "",
+    "hotlineTypes": {
+      "general": "0-2271-3700",
+      "lostCard": "",
+      "lostAccount": "",
+      "fraudReport": "",
+      "promptpayFreeze": ""
+    }
+  },
+  "sme": {
+    "nameTH": "ธนาคารพัฒนาวิสาหกิจขนาดกลางและขนาดย่อม",
+    "shortName": "SME D Bank",
+    "logoUrl": "https://csrgroup.co.th/img/Client258-7.png",
+    "website": "",
+    "hotlineTypes": {
+      "general": "1357",
+      "lostCard": "",
+      "lostAccount": "",
+      "fraudReport": "",
+      "promptpayFreeze": ""
+    }
+  },
+  "boct": {
+    "nameTH": "ธนาคารแห่งประเทศจีน (ไทย)",
+    "shortName": "BOCT",
+    "logoUrl": "https://e7.pngegg.com/pngimages/384/155/png-clipart-bank-of-china-hong-kong-business-mortgage-loan-bank-text-trademark-thumbnail.png",
+    "website": "",
+    "hotlineTypes": {
+      "general": "0-2679-5566",
+      "lostCard": "",
+      "lostAccount": "",
+      "fraudReport": "",
+      "promptpayFreeze": ""
+    }
+  },
+  "truemoney": {
+    "nameTH": "ทรูมันนี่",
+    "shortName": "TrueMoney",
+    "logoUrl": "https://vectorseek.com/wp-content/uploads/2023/12/TrueMoney-Wallet-Icon-Logo-Vector.svg-.png",
+    "website": "",
+    "hotlineTypes": {
+      "general": "1240",
+      "lostCard": "",
+      "lostAccount": "",
+      "fraudReport": "",
+      "promptpayFreeze": ""
+    }
+  }
+}
